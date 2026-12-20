@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #F5F3EF;
+    color: #292638;
+}
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    background-color: #FFFFFF;
+    padding: 30px 20px;
+    position: fixed;
+    left: 0;
+    top: 0;
+}
+.logo {
+    font-size: 25px;
+    color: #7156B8;
+    margin-bottom: 45px;
+}
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar li {
+    margin-bottom: 15px;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: #777384;
+    font-size: 15px;
+    display: block;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.sidebar a.active {
+    background-color: #EEE9FA;
+    color: #7156B8;
+    font-weight: bold;
+}
+.dashboard {
+    margin-left: 240px;
+    padding: 40px;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.topbar h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.topbar p {
+    color: #888494;
+}
+
+.topbar button {
+    background-color: #7156B8;
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.summary {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    flex: 1;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.card h3 {
+    color: #888494;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 26px;
+    font-weight: bold;
+    color: #292638;
+}
+
+.transactions {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    overflow-x: auto;
+}
+
+.transactions h2 {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th {
+    color: #888494;
+    font-size: 13px;
+    font-weight: normal;
+    padding: 15px;
+    border-bottom: 1px solid #EEEEF1;
+}
+
+td {
+    padding: 18px 15px;
+    font-size: 14px;
+    border-bottom: 1px solid #F1F0F3;
+}
+@media (max-width: 768px) {
+
+    .sidebar {
+        width: 160px;
+    }
+
+    .dashboard {
+        margin-left: 160px;
+        padding: 20px;
+    }
+
+    .summary {
+        flex-direction: column;
+    }
+
+    .topbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+}

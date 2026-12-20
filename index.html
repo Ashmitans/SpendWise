@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SpendWise | Expense Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <h2 class="logo">SpendWise.</h2>
+
+        <nav>
+            <ul>
+                <li><a href="#" class="active">Overview</a></li>
+                <li><a href="#">Transactions</a></li>
+                <li><a href="#">Budgets</a></li>
+                <li><a href="#">Reports</a></li>
+                <li><a href="#">Settings</a></li>
+            </ul>
+        </nav>
+
+    </aside>
+
+
+    <!-- Main Dashboard -->
+    <main class="dashboard">
+
+        <header class="topbar">
+
+            <div>
+                <h1>Dashboard</h1>
+                <p>Welcome back! Here's your financial overview.</p>
+            </div>
+
+            <button type="button">+ Add Expense</button>
+
+        </header>
+
+
+        <!-- Summary Cards -->
+        <section class="summary">
+
+            <article class="card">
+                <h3>Total Balance</h3>
+                <p>₹26,500</p>
+            </article>
+
+            <article class="card">
+                <h3>Total Income</h3>
+                <p>₹45,000</p>
+            </article>
+
+            <article class="card">
+                <h3>Total Expenses</h3>
+                <p>₹18,500</p>
+            </article>
+
+        </section>
+
+
+        <!-- Recent Transactions -->
+        <section class="transactions">
+
+            <h2>Recent Transactions</h2>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Expense</th>
+                        <th>Category</th>
+                        <th>Date</th>
+                        <th>Amount</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Groceries</td>
+                        <td>Food</td>
+                        <td>20 Dec 2026</td>
+                        <td>₹1,200</td>
+                    </tr>
+
+                    <tr>
+                        <td>Movie Tickets</td>
+                        <td>Entertainment</td>
+                        <td>19 Dec 2026</td>
+                        <td>₹500</td>
+                    </tr>
+
+                    <tr>
+                        <td>Bus Pass</td>
+                        <td>Transport</td>
+                        <td>18 Dec 2026</td>
+                        <td>₹800</td>
+                    </tr>
+
+                    <tr>
+                        <td>Shopping</td>
+                        <td>Shopping</td>
+                        <td>17 Dec 2026</td>
+                        <td>₹2,000</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
